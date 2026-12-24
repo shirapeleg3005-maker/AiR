@@ -46,29 +46,23 @@ a{color:inherit;text-decoration:none}
 /* המילה AiR היא ציור קבוע (לא פונט). hue = ההילה שמאחוריה */
 .logo{position:relative;width:262px;height:113px;margin:0 auto;display:grid;place-items:center;animation:power .9s ease-out}
 .logo svg{grid-area:1/1;display:block;width:100%;fill:url(#ice);stroke:none;overflow:visible;position:relative;z-index:1}
-.logo > svg:last-child{
-  filter:
-    drop-shadow(0 0 3px rgba(151,208,236,.78))
-    drop-shadow(0 0 9px rgba(108,177,211,.48));
-}
 .logo path{vector-effect:non-scaling-stroke}
 .logo .r{fill:#1B2328;stroke:#5F8CA3;stroke-width:1.2px;paint-order:stroke fill}
 .logo .hue path{fill:#6EAFD2;stroke:none}
 .logo .hue{
   z-index:0;
-  transform:scale(1.12);
-  transform-origin:center;
-  filter:blur(24px);
-  opacity:.72;
-  -webkit-mask-image:radial-gradient(ellipse 76% 92% at 50% 50%,#000 48%,rgba(0,0,0,.9) 68%,rgba(0,0,0,.45) 82%,transparent 100%);
-  mask-image:radial-gradient(ellipse 76% 92% at 50% 50%,#000 48%,rgba(0,0,0,.9) 68%,rgba(0,0,0,.45) 82%,transparent 100%)
+  filter:blur(18px);
+  opacity:.68;
+  transform:none;
+  -webkit-mask:none;
+  mask:none
 }
 .logo .near{
-  transform:scale(1.055);
-  filter:blur(10px);
-  opacity:.88;
-  -webkit-mask-image:radial-gradient(ellipse 72% 88% at 50% 50%,#000 52%,rgba(0,0,0,.92) 70%,rgba(0,0,0,.38) 86%,transparent 100%);
-  mask-image:radial-gradient(ellipse 72% 88% at 50% 50%,#000 52%,rgba(0,0,0,.92) 70%,rgba(0,0,0,.38) 86%,transparent 100%)
+  filter:blur(8px);
+  opacity:.82;
+  transform:none;
+  -webkit-mask:none;
+  mask:none
 }
 #home header strong{display:block;margin:28px 0 24px;font-size:18px;line-height:1.3;direction:ltr;color:var(--ice)}
 #home header h2{font-size:28px;line-height:1.2}
