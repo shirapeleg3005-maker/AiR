@@ -44,21 +44,21 @@ a{color:inherit;text-decoration:none}
 .marks img{display:block;width:auto;height:70px}
 /* ל-R קו רך ודק יותר מאשר ל-Ai */
 /* המילה AiR היא ציור קבוע (לא פונט). hue = ההילה שמאחוריה */
-.logo{position:relative;width:262px;height:113px;margin:0 auto;display:grid;place-items:center;animation:power .9s ease-out}
+.logo{position:relative;width:min(262px,calc(100vw - 44px));height:auto;aspect-ratio:262/113;margin:0 auto;display:grid;place-items:center;overflow:visible;animation:power .9s ease-out}
 .logo svg{grid-area:1/1;display:block;width:100%;fill:url(#ice);stroke:none;overflow:visible;position:relative;z-index:1}
 .logo path{vector-effect:non-scaling-stroke}
 .logo .r{fill:#1B2328;stroke:#5F8CA3;stroke-width:1.2px;paint-order:stroke fill}
 .logo .hue path{fill:#6EAFD2;stroke:none}
 .logo .hue{
   z-index:0;
-  filter:blur(18px);
+  filter:blur(14px);
   opacity:.68;
   transform:none;
   -webkit-mask:none;
   mask:none
 }
 .logo .near{
-  filter:blur(8px);
+  filter:blur(6px);
   opacity:.82;
   transform:none;
   -webkit-mask:none;
@@ -129,5 +129,8 @@ svg{flex:none;fill:none;stroke:currentColor;stroke-width:1.8}
 @media (max-width:599px){
  .bar{padding-top:calc(6px + env(safe-area-inset-top,0px))}
  #home header{padding-top:calc(24px + env(safe-area-inset-top,0px))}
+ .logo{width:min(246px,calc(100vw - 60px))}
+ .logo .hue{filter:blur(10px);opacity:.58}
+ .logo .near{filter:blur(4px);opacity:.78}
  .note{padding-bottom:calc(40px + env(safe-area-inset-bottom,0px))}
 }
