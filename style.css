@@ -49,20 +49,13 @@ a{color:inherit;text-decoration:none}
 .logo path{vector-effect:non-scaling-stroke}
 .logo .r{fill:#1B2328;stroke:#5F8CA3;stroke-width:1.2px;paint-order:stroke fill}
 .logo .hue path{fill:#6EAFD2;stroke:none}
-.logo .hue{
-  z-index:0;
-  filter:blur(14px);
-  opacity:.68;
-  transform:none;
-  -webkit-mask:none;
-  mask:none
-}
-.logo .near{
-  filter:blur(6px);
-  opacity:.82;
-  transform:none;
-  -webkit-mask:none;
-  mask:none
+.logo .hue{display:none}
+.logo .near{display:none}
+.logo > svg:last-child{
+  filter:
+    drop-shadow(0 0 2px rgba(201,234,250,.9))
+    drop-shadow(0 0 7px rgba(110,175,210,.72))
+    drop-shadow(0 0 14px rgba(110,175,210,.38));
 }
 #home header strong{display:block;margin:28px 0 24px;font-size:18px;line-height:1.3;direction:ltr;color:var(--ice)}
 #home header h2{font-size:28px;line-height:1.2}
@@ -130,7 +123,5 @@ svg{flex:none;fill:none;stroke:currentColor;stroke-width:1.8}
  .bar{padding-top:calc(6px + env(safe-area-inset-top,0px))}
  #home header{padding-top:calc(24px + env(safe-area-inset-top,0px))}
  .logo{width:min(246px,calc(100vw - 60px))}
- .logo .hue{filter:blur(10px);opacity:.58}
- .logo .near{filter:blur(4px);opacity:.78}
  .note{padding-bottom:calc(40px + env(safe-area-inset-bottom,0px))}
 }
